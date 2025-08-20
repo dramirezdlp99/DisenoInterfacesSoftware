@@ -1,103 +1,74 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
+    <div className='flex items-center justify-center w-screen h-screen bg-indigo-200'>
+      <main className='bg-white p-5 rounded-2xl shadow-xl w-80 h-auto'>
+        <header className='flex justify-between items-center mb-4 text-xs text-gray-400'>
+          <span>Tue Feb 18 2025</span>
+          <span>9:31:25 p.m.</span>
+        </header>
+        
+        <h1 className='text-lg font-bold text-indigo-700 mb-4'>List Tailwind</h1>
+        
+        <section className='grid grid-cols-7 gap-1 mb-5 text-center'>
+          <article><span className='text-xs text-black font-medium block mb-1'>s</span><span className='text-sm text-black'>24</span></article>
+          <article><span className='text-xs text-black font-medium block mb-1'>m</span><span className='text-sm text-black'>25</span></article>
+          <article><span className='text-xs text-black font-medium block mb-1'>t</span><span className='text-sm text-black'>26</span></article>
+          <article><span className='text-xs text-black font-medium block mb-1'>w</span><span className='text-sm text-black'>27</span></article>
+          <article><span className='text-xs text-black font-medium block mb-1'>t</span><span className='text-sm text-black'>28</span></article>
+          <article><span className='text-xs text-black font-medium block mb-1'>f</span><span className='text-sm text-black'>29</span></article>
+          <article><span className='text-xs text-black font-medium block mb-1'>s</span><span className='text-sm text-black'>30</span></article>
+        </section>
+        
+        <section className='space-y-2'>
+          <article className='flex items-center justify-between bg-indigo-50 p-2 rounded-lg'>
+            <span className='flex items-center gap-2'>
+              <i className='w-4 h-4 bg-green-500 rounded-full flex items-center justify-center text-white text-xs'>✓</i>
+              <span className='text-gray-400 line-through text-sm'>take out the trash</span>
+            </span>
+            <time className='text-xs text-gray-500'>9:00 AM</time>
+          </article>
+          
+          <article className='flex items-center justify-between bg-indigo-50 p-2 rounded-lg'>
+            <span className='flex items-center gap-2'>
+              <i className='w-4 h-4 bg-green-500 rounded-full flex items-center justify-center text-white text-xs'>✓</i>
+              <span className='text-gray-400 line-through text-sm'>do homework</span>
+            </span>
+            <time className='text-xs text-gray-500'>12:00 PM</time>
+          </article>
+          
+          <article className='flex items-center justify-between bg-indigo-50 p-2 rounded-lg'>
+            <span className='flex items-center gap-2'>
+              <i className='w-4 h-4 bg-indigo-300 rounded-full'></i>
+              <span className='text-gray-600 text-sm'>go to grocery store</span>
+            </span>
+            <time className='text-xs text-gray-500'>1:00 PM</time>
+          </article>
+          
+          <article className='flex items-center justify-between bg-indigo-50 p-2 rounded-lg'>
+            <span className='flex items-center gap-2'>
+              <i className='w-4 h-4 bg-indigo-300 rounded-full'></i>
+              <span className='text-gray-600 text-sm'>run 5 kilometers</span>
+            </span>
+            <time className='text-xs text-gray-500'>4:20 PM</time>
+          </article>
+          
+          <article className='flex items-center justify-between bg-indigo-50 p-2 rounded-lg'>
+            <span className='flex items-center gap-2'>
+              <i className='w-4 h-4 bg-indigo-300 rounded-full'></i>
+              <span className='text-gray-600 text-sm'>load the dishwasher</span>
+            </span>
+            <time className='text-xs text-gray-500'>9:00 PM</time>
+          </article>
+          
+          <article className='flex items-center justify-between bg-indigo-50 p-2 rounded-lg'>
+            <span className='flex items-center gap-2'>
+              <i className='w-4 h-4 bg-indigo-300 rounded-full'></i>
+              <span className='text-gray-600 text-sm'>Take out the trash</span>
+            </span>
+            <time className='text-xs text-gray-500'>9:00 AM</time>
+          </article>
+        </section>
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
     </div>
   );
 }
